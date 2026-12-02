@@ -157,6 +157,7 @@ dotnet test
 
 - Change how to query the DB, the amount of times someone has tried to login, don't using the logs, instead of that, using the table users with an attribute for attempts and another for time blocked, using triggers for this attributes.
 - Use functions for instead of repetitive code, like the creation of store procedures in the controllers.
+- Optimize SQL Server queries following the book Ben-Gan et al. - 2015 - T-SQL querying.
 - Testing simulations.
 
 ---
